@@ -1,0 +1,20 @@
+{
+  "name": "multica-tui",
+  "version": "0.1.0",
+  "description": "Terminal dashboard for Multica using Ink",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "multica-tui": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ink": "^5.2.1",
+    "react": "^18.3.1"
+  }
+}
